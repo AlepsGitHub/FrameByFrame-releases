@@ -323,3 +323,16 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding-top:44px}
 .ptable .y{color:var(--teal)} .ptable .n{color:var(--dim)}
 .pnote{max-width:860px;margin:22px auto 0;color:var(--muted);font-size:12.5px;text-align:center}
 @media (max-width:760px){.plans{grid-template-columns:1fr}.ptable .row{grid-template-columns:1.4fr .8fr .8fr;padding:11px 12px;font-size:12px}}
+
+.cur{position:absolute;top:0;right:0;display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line2);border-radius:999px;background:rgba(255,255,255,.03)}
+.cur button{border:0;background:none;color:var(--muted);font-family:var(--mono);font-size:11px;padding:6px 11px;border-radius:999px;cursor:pointer}
+.cur button[aria-pressed=true]{background:rgba(255,255,255,.12);color:var(--text)}
+.pr-hero{position:relative}
+@media (max-width:760px){.cur{position:static;margin-top:18px}}
+.support .incl{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px}
+.support .incl div{border:1px solid var(--line);border-radius:14px;padding:14px;font-size:12.5px;background:rgba(255,255,255,.02)}
+.support .incl b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;font-weight:500}
+.support .incl ul{list-style:none;display:grid;gap:6px;color:#d9d8d2}
+.support .incl .pro{border-color:rgba(124,77,255,.4);background:rgba(124,77,255,.06)}
+.support .incl .pro b{color:#b9a3ff}
+@media (max-width:760px){.support .incl{grid-template-columns:1fr}}
