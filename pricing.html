@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing - FrameByFrame</title>
+<meta name="claude:search" content="Pricing page for the FrameByFrame video editor: a free open-source edition and FrameByFrame Pro at 1,500 naira a month, 6,000 naira for 6 months or 10,000 naira a year, with a feature comparison.">
+<meta name="description" content="FrameByFrame is a free video editor for Windows and macOS: timeline editing, auto captions, background removal, voice clean-up and 4K export. No watermark, no account.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="FrameByFrame - Free video editor">
+<meta property="og:description" content="Edit every frame. Free. Timeline editing, auto captions, background removal and 4K export for Windows and macOS.">
+<meta property="og:image" content="assets/editor.webp">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="brand" href="index.html"><img src="assets/icon.png" alt="">FrameByFrame</a>
+  <div class="links">
+    <a href="index.html#features">Features</a>
+    <a href="index.html#use-cases">Use cases</a>
+    <a href="#pfaq">FAQ</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="index.html#support">Support</a>
+  </div>
+  <a class="gh-pill" href="#" data-github target="_blank" rel="noopener" aria-label="FrameByFrame on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub<span class="stars" data-stars hidden></span></a>
+  <a class="btn btn-cream" href="index.html#download">Download free <span class="arrow">&#8599;</span></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span></button>
+</nav>
+<main class="wrap" style="width:min(1080px,calc(100% - 40px));margin:0 auto">
+  <section class="pr-hero">
+    <span class="eyebrow">Pricing</span>
+    <h1 style="margin-top:14px">Start free.<br><span class="g">Go Pro for less than a meal.</span></h1>
+    <p>The open-source edition is free forever. FrameByFrame Pro adds the AI tools, 4K export and the template packs, paid in naira.</p>
+    <div class="bill" role="group" aria-label="Billing period">
+      <button data-plan="m" aria-pressed="true">Monthly</button>
+      <button data-plan="h" aria-pressed="false">6 months<span class="save">-33%</span></button>
+      <button data-plan="y" aria-pressed="false">12 months<span class="save">-44%</span></button>
+    </div>
+  </section>
+
+  <section class="plans">
+    <div class="plan">
+      <span class="tag">Open source</span>
+      <h3>Free</h3>
+      <div class="price"><b>&#8358;0</b><span>forever</span></div>
+      <div class="per">MIT licence &middot; no account</div>
+      <ul>
+        <li>Full timeline: cut, split, trim, ripple delete, speed</li>
+        <li>Text, titles, stickers, transitions and filters</li>
+        <li>Keyframes, masks, blend modes and colour adjust</li>
+        <li>Type your own captions and export .srt</li>
+        <li>Export MP4 up to 1080p, GIF, MP3 and WAV</li>
+        <li>No watermark, ever</li>
+      </ul>
+      <a class="btn btn-ghost" href="#" data-github target="_blank" rel="noopener">Get it on GitHub <span class="arrow">&#8599;</span></a>
+    </div>
+    <div class="plan pro">
+      <span class="tag" style="color:#b9a3ff">Most popular</span>
+      <h3>FrameByFrame Pro</h3>
+      <div class="price"><b id="pp">&#8358;1,500</b><span id="pu">/ month</span></div>
+      <div class="per" id="pn">Cancel any time</div>
+      <ul>
+        <li class="head">Everything in Free, plus</li>
+        <li>Auto captions with word-by-word timing, 99 languages</li>
+        <li>Caption translation and two-language captions</li>
+        <li>Background removal - no green screen</li>
+        <li>Noise reduction, voice enhance, text to speech, auto-duck</li>
+        <li>Auto highlights, smooth slow-mo, stabilise and upscale</li>
+        <li>4K, HEVC and graphics-card exports</li>
+        <li>Template packs, music and sound library</li>
+      </ul>
+      <a class="btn btn-grad" href="#" id="buy">Get Pro <span class="arrow">&#8599;</span></a>
+    </div>
+  </section>
+
+  <section class="ptable" aria-label="Compare plans">
+    <div class="row"><span>Feature</span><span>Free</span><span>Pro</span></div>
+    <div class="row"><span>Timeline editing, text, stickers, transitions</span><span class="y">&#10003;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Keyframes, masks, blend modes, colour</span><span class="y">&#10003;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>No watermark</span><span class="y">&#10003;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Export up to 1080p</span><span class="y">&#10003;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>4K, HEVC and graphics-card export</span><span class="n">&mdash;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Auto captions and translation</span><span class="n">&mdash;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Background removal</span><span class="n">&mdash;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Noise reduction, voice enhance, text to speech</span><span class="n">&mdash;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Auto highlights, slow-mo, stabilise, upscale</span><span class="n">&mdash;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Templates, music and sound packs</span><span class="n">&mdash;</span><span class="y">&#10003;</span></div>
+    <div class="row"><span>Price</span><span>&#8358;0</span><span>from &#8358;833 / month</span></div>
+  </section>
+  <p class="pnote">Prices in Nigerian naira. Pay by card, bank transfer or USSD. Your Pro key unlocks the app on your computer - no account needed.</p>
+
+  <section class="faq" id="pfaq" style="margin-top:80px">
+    <div>
+      <span class="eyebrow">Pricing questions.</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="qas">
+      <div class="qa"><button aria-expanded="false">What happens when my Pro time ends?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div>FrameByFrame keeps working as the free edition. Your projects stay safe and open as normal - only the Pro tools lock until you renew.</div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I try Pro before paying?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div>Start with the monthly plan - it's the cheapest way to try every Pro tool. Move to 6 or 12 months any time to save up to 44%.</div></div></div>
+      <div class="qa"><button aria-expanded="false">Is the free edition really free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div>Yes. It's open source under the MIT licence, with no watermark, no ads and no account. Download it from GitHub.</div></div></div>
+      <div class="qa"><button aria-expanded="false">How do I pay?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div>Checkout runs through Selar: card, bank transfer or USSD in naira, and international cards too. Your Pro key arrives by email right after payment.</div></div></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wide" style="width:min(980px,calc(100% - 40px))">
+    <div class="fcols">
+      <div>
+        <a class="brand" href="index.html#top"><img src="assets/icon.png" alt="">FrameByFrame</a>
+        <p class="tag">Edit every frame. A studio of your own, free for everyone.</p>
+        <a class="gh" href="index.html#" data-github target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+      </div>
+      <div><h5>Product</h5><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#use-cases">Use cases</a></li><li><a href="index.html#app">Screenshots</a></li><li><a href="index.html#download" data-open-download>Download free</a></li></ul></div>
+      <div><h5>Resources</h5><ul><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#" data-github target="_blank" rel="noopener">GitHub repo &#8599;</a></li><li><a href="index.html#" data-releases target="_blank" rel="noopener">Release notes &#8599;</a></li><li><a href="index.html#" data-issues target="_blank" rel="noopener">Report a problem &#8599;</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="pricing.html">Pricing</a></li><li><a href="index.html#" data-coffee target="_blank" rel="noopener">Show love on Selar &#8599;</a></li><li><a href="index.html#support">Why support</a></li><li><a href="index.html#" data-github target="_blank" rel="noopener">Open-source edition &#8599;</a></li></ul></div>
+    </div>
+    <div class="big-mark"><img src="assets/icon.png" alt=""><div class="word">FrameByFrame</div></div>
+    <div class="legal"><span>&copy; <span id="yr">2026</span> FrameByFrame</span><span>Made for creators, frame by frame.</span><span><a href="index.html#faq">Privacy</a> &nbsp;&middot;&nbsp; <a href="index.html#faq">Terms</a></span></div>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+<script>
+/* ======================= SETTINGS ======================= */
+const PRO_URL = { m: "", h: "", y: "" };  // Selar checkout links for monthly / 6 months / 12 months (empty = "coming soon")
+const GITHUB  = "https://github.com/AlepsGitHub/FrameByFrame";
+const COFFEE_URL = "https://selar.com/showlove/framebyframe";
+const RELEASES = "https://github.com/AlepsGitHub/FrameByFrame-releases";
+/* ======================================================== */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+$$("[data-github]").forEach(a => a.href = GITHUB);
+$$("[data-coffee]").forEach(a => a.href = COFFEE_URL);
+$$("[data-releases]").forEach(a => a.href = RELEASES + "/releases");
+$$("[data-issues]").forEach(a => a.href = RELEASES + "/issues");
+const yr = $("#yr"); if (yr) yr.textContent = new Date().getFullYear();
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2400)}
+const PLANS = {
+  m: {price:"\u20a61,500", unit:"/ month",    note:"Cancel any time"},
+  h: {price:"\u20a66,000", unit:"/ 6 months", note:"\u20a61,000 a month \u00b7 save 33%"},
+  y: {price:"\u20a610,000", unit:"/ year",    note:"\u20a6833 a month \u00b7 save 44%"}
+};
+let plan = "m";
+function setPlan(p){
+  plan = p;
+  $$(".bill button").forEach(b => b.setAttribute("aria-pressed", b.dataset.plan === p));
+  $("#pp").textContent = PLANS[p].price; $("#pu").textContent = PLANS[p].unit; $("#pn").textContent = PLANS[p].note;
+  $("#buy").href = PRO_URL[p] || "#";
+}
+$$(".bill button").forEach(b => b.onclick = () => setPlan(b.dataset.plan));
+setPlan("m");
+$("#buy").addEventListener("click", e => { if (!PRO_URL[plan]) { e.preventDefault(); toast("Pro checkout opens very soon - check back shortly!"); } else { $("#buy").target = "_blank"; } });
+$$(".qa button").forEach(b => b.onclick = () => {
+  const q = b.parentElement, open = !q.classList.contains("open");
+  $$(".qa").forEach(x => { x.classList.remove("open"); x.querySelector("button").setAttribute("aria-expanded", "false"); });
+  if (open) { q.classList.add("open"); b.setAttribute("aria-expanded", "true"); }
+});
+</script>
+</body>
+</html>
