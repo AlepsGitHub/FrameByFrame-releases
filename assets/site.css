@@ -33,11 +33,11 @@ a:hover .arrow,button:hover .arrow{transform:translate(2px,-2px)}
 .ring{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.04);pointer-events:none}
 
 /* nav */
-.nav{position:sticky;top:10px;z-index:50;margin:10px auto 0;width:min(808px,calc(100% - 24px));display:flex;align-items:center;gap:22px;padding:7px 8px 7px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(16,16,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav{position:sticky;top:10px;z-index:50;margin:10px auto 0;width:min(940px,calc(100% - 24px));display:flex;align-items:center;gap:22px;padding:7px 8px 7px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(16,16,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .brand{display:flex;align-items:center;gap:9px;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.5px}
 .brand img{width:28px;height:28px;border-radius:8px}
 .nav .links{margin-left:auto;display:flex;gap:22px}
-.nav .links a{font-size:12px;font-weight:550;color:var(--muted);transition:color .15s}
+.nav .links a{white-space:nowrap;font-size:12px;font-weight:550;color:var(--muted);transition:color .15s}
 .nav .links a:hover{color:var(--text)}
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-weight:550;font-size:12px;white-space:nowrap;transition:transform .15s,background .15s,box-shadow .2s}
 .btn-cream{background:var(--cream);color:#151515;padding:9px 14px}
@@ -336,3 +336,93 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding-top:44px}
 .support .incl .pro{border-color:rgba(124,77,255,.4);background:rgba(124,77,255,.06)}
 .support .incl .pro b{color:#b9a3ff}
 @media (max-width:760px){.support .incl{grid-template-columns:1fr}}
+
+
+.theme-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line2);color:var(--text)}
+.theme-btn:hover{background:rgba(127,127,127,.12)}
+html[data-theme=light] .theme-btn .sun,html:not([data-theme=light]) .theme-btn .moon{display:none}
+.tag-pro{color:#b9a3ff}
+
+.bill button{white-space:nowrap}
+@media (max-width:760px){.bill{display:flex;width:100%}.bill button{flex:1;padding:9px 6px}.bill button .save{display:block;margin:2px 0 0}}
+html[data-theme=light] .plan .per,html[data-theme=light] .bill button .save,html[data-theme=light] .ptable .y{color:#08838c}
+html[data-theme=light] .tag-pro{color:#5b33e0}
+
+/* ==== generated: light theme ==== */
+html[data-theme=light]{--bg:#f7f6f2;--bg2:#f1f0ea;--card:#ffffff;--card2:#f5f4ef;--line:rgba(20,20,30,.09);--line2:rgba(20,20,30,.16);--text:#141414;--muted:#5c5b57;--dim:#8a8984;--cream:#141414;color-scheme:light}
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=light] .skip:focus{color:#ffffff}
+html[data-theme=light] /* background: dotted grid + soft rings like the reference */
+.bg-dots{background-image:radial-gradient(rgba(20,20,30,0.081) 1px,transparent 1px);mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 30%,transparent 75%)}
+html[data-theme=light] .ring{border:1px solid rgba(20,20,30,0.046)}
+html[data-theme=light] /* nav */
+.nav{background:rgba(250,250,247,.78)}
+html[data-theme=light] .btn-cream{color:#f7f6f2}
+html[data-theme=light] .btn-cream:hover{background:#000}
+html[data-theme=light] .btn-ghost:hover{background:rgba(20,20,30,0.057)}
+html[data-theme=light] .badge .eyebrow{color:#5b33e0}
+html[data-theme=light] .frames i{border:1px solid rgba(20,20,30,0.207)}
+html[data-theme=light] .frames i::before,html[data-theme=light] .frames i::after{background:rgba(20,20,30,0.253)}
+html[data-theme=light] .os-tabs button[aria-selected=true]{background:#e9e8e2}
+html[data-theme=light] .btn-dl{background:#1d1c1a;color:#f7f6f2}
+html[data-theme=light] .btn-dl:hover{background:#000}
+html[data-theme=light] .cmd{background:#f2f1ec}
+html[data-theme=light] .cmd button{color:#f7f6f2}
+html[data-theme=light] /* feature tabs + window */
+.feat{background:linear-gradient(#efeee8,var(--bg))}
+html[data-theme=light] .ftabs .in{background:#f3f2ed}
+html[data-theme=light] .ftabs button[aria-selected=true]{background:#e9e8e2}
+html[data-theme=light] .window{background:#f2f1ec}
+html[data-theme=light] .wbar i{background:rgba(20,20,30,0.161)}
+html[data-theme=light] .fcard{background:linear-gradient(180deg,#ffffff,#f4f3ee)}
+html[data-theme=light] /* visuals */
+.strip{background:#f7f6f2}
+html[data-theme=light] .cut{background-image:linear-gradient(45deg,#ecebe5 25%,transparent 25%),linear-gradient(-45deg,#ecebe5 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#ecebe5 75%),linear-gradient(-45deg,transparent 75%,#ecebe5 75%)}
+html[data-theme=light] .cut .dash{border:1px dashed rgba(20,20,30,0.287)}
+html[data-theme=light] .wave i{background:#2e2d2a}
+html[data-theme=light] .wave.noisy i{background:#9a9893}
+html[data-theme=light] .chip{background:#f3f2ed}
+html[data-theme=light] /* freedom card */
+.freedom{background:radial-gradient(120% 120% at 70% 50%,rgba(124,77,255,.10),transparent 55%),linear-gradient(180deg,#ffffff,#f2f1ec)}
+html[data-theme=light] .lockcard{background:#ffffff}
+html[data-theme=light] .lockcard .eyebrow{color:#5b33e0}
+html[data-theme=light] .lockcard .lk{color:#4a24d0}
+html[data-theme=light] .tag-float{background:#f7f6f2}
+html[data-theme=light] .case{background:#f3f2ed}
+html[data-theme=light] .case:hover{background:#ffffff}
+html[data-theme=light] .c4 .top svg:first-child{color:#5b33e0}
+html[data-theme=light] .shot{background:#f2f1ec;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 1px rgba(20,20,30,0.023)}
+html[data-theme=light] .shot-tabs button[aria-selected=true]{background:#f6f5f0}
+html[data-theme=light] /* support */
+.support{background:#f3f2ed}
+html[data-theme=light] .support .r{background:radial-gradient(90% 90% at 50% 50%,rgba(255,92,140,.12),transparent 60%),#ffffff}
+html[data-theme=light] .cup{background:#f7f6f2}
+html[data-theme=light] /* closing cta */
+.cta{background:linear-gradient(180deg,#f7f6f2,#f3f2ed)}
+html[data-theme=light] .cta .film{background:repeating-linear-gradient(115deg,transparent 0 7px,rgba(20,20,30,0.069) 7px 8px);mask-image:linear-gradient(90deg,#000,transparent)}
+html[data-theme=light] .big-mark .word{background:linear-gradient(90deg,#2b2a27,#000000 30%,#6b6a66 55%,#000000 80%)}
+html[data-theme=light] .modal .box{background:#ffffff}
+html[data-theme=light] .modal .x:hover{background:#e9e8e2}
+html[data-theme=light] .dl-item{background:#f2f1ec}
+html[data-theme=light] .toast{color:#f7f6f2}
+html[data-theme=light] .nav .gh-pill:hover{background:rgba(20,20,30,0.069)}
+html[data-theme=light] .repo{background:linear-gradient(180deg,rgba(20,20,30,0.040),rgba(20,20,30,0.011))}
+html[data-theme=light] .repo .files{color:#33333a}
+html[data-theme=light] .bill{background:rgba(20,20,30,0.034)}
+html[data-theme=light] .bill button[aria-pressed=true]{color:#f7f6f2}
+html[data-theme=light] .plan{background:linear-gradient(180deg,rgba(20,20,30,0.034),rgba(20,20,30,0.011))}
+html[data-theme=light] .plan.pro{background:radial-gradient(120% 80% at 100% 0,rgba(124,77,255,.16),transparent 60%),radial-gradient(90% 70% at 0 0,rgba(0,194,206,.12),transparent 60%),#ffffff}
+html[data-theme=light] .plan li{color:#2b2a27}
+html[data-theme=light] .ptable .row:first-child{background:rgba(20,20,30,0.034)}
+html[data-theme=light] .cur{background:rgba(20,20,30,0.034)}
+html[data-theme=light] .cur button[aria-pressed=true]{background:rgba(20,20,30,0.138)}
+html[data-theme=light] .support .incl div{background:rgba(20,20,30,0.023)}
+html[data-theme=light] .support .incl ul{color:#2b2a27}
+html[data-theme=light] .support .incl .pro b{color:#5b33e0}
+html[data-theme=light] .tag-pro{color:#5b33e0}
+html[data-theme=light] .btn-cream{color:#f7f6f2}html[data-theme=light] .btn-cream:hover{background:#000}
+html[data-theme=light] .bill button[aria-pressed=true]{color:#f7f6f2}
+html[data-theme=light] .plan.pro{background:radial-gradient(120% 80% at 100% 0,rgba(124,77,255,.14),transparent 60%),radial-gradient(90% 70% at 0 0,rgba(0,194,206,.12),transparent 60%),#fff}
+/* bigger type on phones */
+@media (max-width:760px){body{font-size:15.5px}body{font-size:15.5px}.eyebrow{font-size:12px}.nav .links a{font-size:14px}.btn{font-size:14px}.badge b{font-size:14.5px}.hero p.lead{font-size:15.5px}.avail{font-size:11px}.os-tabs button{font-size:14px}.btn-dl{font-size:14px}.spec{font-size:11px}.cmd{font-size:12px}.cmd button{font-size:13px}.sub-links{font-size:11px}.mac-note{font-size:13px}.ftabs button{font-size:14px}.wbar{font-size:11px}.fcard h3{font-size:15.5px}.fcard p{font-size:12.5px}.fcard .more{font-size:12px}.capt .tc{font-size:10.5px}.chip{font-size:11px}.trust div{font-size:12.5px}.freedom p{font-size:14px}.ticks{font-size:13px}.link-cta{font-size:14px}.lockcard .eyebrow{font-size:10px}.lockcard .s{font-size:11.5px}.lockcard .foot{font-size:9.5px}.tag-float{font-size:11px}.head-row p{font-size:14px}.case p{font-size:12.5px}.shot-head{font-size:12.5px}.shot-tabs button{font-size:11px}.step p{font-size:12.5px}.support .l p{font-size:14px}.cup p{font-size:11.5px}.cup .mono{font-size:10px}.qa button{font-size:13.5px}.qa .a>div{font-size:13px}.cta p{font-size:14px}.cta small{font-size:11.5px}.fcols .tag{font-size:13px}.fcols h5{font-size:13px}.fcols li a{font-size:13px}.legal{font-size:11.5px}.dl-item b{font-size:14px}.dl-item span{font-size:11px}.toast{font-size:14px}/* github */
+.nav .gh-pill{font-size:14px}.nav .gh-pill .stars{font-size:13px}.ghsec p{font-size:15.5px}.repo{font-size:14.5px}.repo .top .pub{font-size:12px}.repo .meta{font-size:13px}.repo .files{font-size:13.5px}.bill button{font-size:14px}.bill button .save{font-size:12px}.plan .tag{font-size:13px}.plan .price span{font-size:14.5px}.plan .per{font-size:13px}.plan ul{font-size:15px}.plan li.head{font-size:14px}.plan .btn{font-size:14.5px}.ptable .row{font-size:14.5px}.ptable .row:first-child{font-size:13px}.pnote{font-size:14px}.cur button{font-size:13px}.support .incl div{font-size:14px}.support .incl b{font-size:12.5px}}
